@@ -26,9 +26,9 @@ export default function AboutSection() {
     },
     {
       year: "2026",
-      title: "Final Year & Advanced Immersive Tech",
+      title: "Bachelor's Degree & Software Engineering",
       location: "BIT / Burkina",
-      description: "Working on virtual reality surgical simulators (Unity & C#) and cloud database systems to address local community needs.",
+      description: "Completed my Bachelor's in Computer Science, delivered final-year project Dica Clinic and now seeking a software engineering role (Java, Python/Django, PostgreSQL).",
       icon: BookOpen,
     },
   ];

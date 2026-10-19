@@ -3,18 +3,18 @@ import { Project, Skill, Experience, Stat } from "./types";
 export const PERSONAL_INFO = {
   fullName: "Sempore Jeriel Wendinda",
   shortName: "Jeriel Sempore",
-  title: "Full Stack & Mobile Developer",
+  title: "Software Engineer | Full Stack & Mobile Developer",
   slogan: "Building African Digital Solutions Through Modern Technologies",
   location: "Koudougou, Burkina Faso",
   email: "semporejeriel@gmail.com",
   whatsapp: "+226 70187090",
   github: "https://github.com/jeylton",
   avatar: "/src/assets/images/jeriel_avatar_1779378266452.png",
-  bio: "I am a Computer Science student at Burkina Institute of Technology passionate about building impactful digital solutions for Africa. I specialize in Flutter, Full Stack development, AI integration and modern mobile systems. My goal is to create innovative platforms capable of solving real-world problems in transportation, healthcare, education and immersive technologies.",
+  bio: "I hold a Bachelor's degree in Computer Science from Burkina Institute of Technology and design complete business applications, from requirements analysis to backend and database. I work with Java, Python (Django), Node.js and PostgreSQL, build mobile apps with Flutter, model solutions in UML and write my technical documentation in LaTeX. I use Git, GitHub and Docker daily and integrate generative AI into applications. My goal is to build reliable platforms that solve real-world problems in transportation, healthcare and education. Available immediately in Ouagadougou.",
   education: {
-    degree: "Bachelor Degree in Computer Science (Final Year)",
+    degree: "Bachelor's Degree in Computer Science and Entrepreneurship",
     institution: "Burkina Institute of Technology (BIT)",
-    period: "2023 - Present"
+    period: "Oct 2023 - Aug 2026"
   }
 };
 
@@ -110,9 +110,12 @@ export const SKILLS: Skill[] = [
   
   // Backend
   { name: "JavaScript", level: 90, category: "Backend" },
-  { name: "Python", level: 80, category: "Backend" },
+  { name: "Java", level: 75, category: "Backend" },
+  { name: "Python (Django)", level: 80, category: "Backend" },
+  { name: "Node.js", level: 85, category: "Backend" },
   
   // Database
+  { name: "PostgreSQL", level: 85, category: "Database" },
   { name: "Firebase", level: 90, category: "Database" },
   { name: "Supabase", level: 85, category: "Database" },
   { name: "MongoDB", level: 80, category: "Database" },
@@ -120,24 +123,27 @@ export const SKILLS: Skill[] = [
   // UI/UX & AI Core
   { name: "Figma", level: 85, category: "Design" },
   { name: "UI/UX Prototyping", level: 88, category: "Design" },
+  { name: "UML Modeling", level: 80, category: "Design" },
   { name: "GitHub / Git", level: 92, category: "AI & Tools" },
   { name: "VS Code", level: 95, category: "AI & Tools" },
+  { name: "Docker", level: 75, category: "AI & Tools" },
+  { name: "LaTeX (technical documentation)", level: 80, category: "AI & Tools" },
   { name: "AI Integration (Gemini, LLMs)", level: 85, category: "AI & Tools" }
 ];
 
 export const EXPERIENCES: Experience[] = [
   {
     id: "uds-research",
-    role: "Academic Software Development Intern",
+    role: "IT Intern",
     organization: "University for Development Studies (UDS)",
-    location: "Tamale, Ghana (Faculty of Physical Science, Dept of Computer Science)",
-    period: "June 2025 - August 2025",
-    description: "Selected for an international academic internship focusing on software development research. Contributed directly to active researchers building educational web tools and optimized relational databases.",
+    location: "Department of Computer Science, Nyankpala campus, Ghana",
+    period: "Aug 2025 - Sept 2025",
+    description: "International academic internship within a computer science department, working both independently and as part of a team on practical activities under tight deadlines.",
     keyAchievements: [
-      "Collaborated on designing optimized web schemas for educational analytics.",
-      "Identified and solved application execution bottlenecks, improving responsiveness by 25%.",
-      "Designed clean interactive frontend charts to simplify research data visualization.",
-      "Gained hands-on experience in cross-border software project teamwork and academic evaluation cycles."
+      "Immersion in a computer science department in an international academic environment.",
+      "Worked independently and in a team, under tight deadlines.",
+      "Took part in the department's hands-on practical activities.",
+      "Internship certificate issued by the University for Development Studies."
     ]
   }
 ];
@@ -154,9 +160,9 @@ export const STATS: Stat[] = [
     description: "Focusing on highly responsive cross-platform architectures"
   },
   {
-    label: "Academics",
-    value: "A Grade",
-    description: "Computer Science candidate in BIT final year"
+    label: "Degree",
+    value: "Bachelor's",
+    description: "Computer Science & Entrepreneurship, BIT (Oct 2023 - Aug 2026)"
   },
   {
     label: "Local Solutions",

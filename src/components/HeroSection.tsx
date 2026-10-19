@@ -29,11 +29,11 @@ export default function HeroSection() {
           {/* Tag Badges */}
           <div className="inline-flex items-center gap-2 p-1.5 pr-4 pl-1.5 self-start bg-cyan-500/10 border border-cyan-400/30 rounded-full text-cyan-300 text-xs font-mono font-medium tracking-wider shadow-[0_0_15px_rgba(6,182,212,0.1)]">
             <span className="flex h-5 px-2 items-center justify-center rounded-full bg-cyan-400 text-[#030712] font-extrabold font-sans text-[10px] tracking-widest uppercase animate-pulse">
-              LIVE
+              AVAILABLE
             </span>
             <span className="flex items-center gap-1.5">
               <Sparkles className="w-3.5 h-3.5 text-cyan-400" />
-              Burkina Institute of Technology Candidate
+              Computer Science Graduate · Available immediately
             </span>
           </div>
 
@@ -65,6 +65,14 @@ export default function HeroSection() {
               className="px-6 py-3.5 rounded-xl bg-white/4 hover:bg-white/8 border border-white/10 hover:border-white/20 text-white font-bold text-sm transition-all duration-300 flex items-center gap-2 cursor-pointer"
             >
               <span>Contact Me</span>
+            </a>
+
+            <a
+              href="/CV_Jeriel_Sempore.pdf"
+              download
+              className="px-6 py-3.5 rounded-xl bg-white/4 hover:bg-white/8 border border-cyan-400/30 hover:border-cyan-400/60 text-cyan-300 font-bold text-sm transition-all duration-300 flex items-center gap-2 cursor-pointer"
+            >
+              <span>Download CV</span>
             </a>
 
             {/* Direct WhatsApp Action with glowing green */}

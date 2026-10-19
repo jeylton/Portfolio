@@ -35,7 +35,7 @@ export default function SkillsSection() {
             My High-Caliber Technologies
           </h2>
           <p className="text-gray-400 mt-2 max-w-xl text-sm leading-relaxed">
-            A meticulously curated set of modern tools and frameworks used to engineer resilient, high-performance interfaces.
+            Languages, frameworks and tools I use to build complete business applications: backend, databases, mobile and documentation.
           </p>
         </div>
 

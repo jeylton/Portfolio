@@ -40,7 +40,7 @@ export default function ExperienceSection() {
                 <div className="space-y-3">
                   <div className="flex flex-wrap items-center justify-between gap-y-2 gap-x-4">
                     <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono text-cyan-400 bg-cyan-400/10 border border-cyan-400/20 font-semibold tracking-wider uppercase">
-                      Academic Internship
+                      Internship · Certificate delivered
                     </span>
                     <div className="flex items-center gap-1.5 font-mono text-xs text-gray-500">
                       <Calendar className="w-3.5 h-3.5" />
@@ -76,7 +76,7 @@ export default function ExperienceSection() {
                   <div className="space-y-3 pt-2">
                     <h4 className="text-xs font-mono font-bold text-gray-300 tracking-wider uppercase flex items-center gap-1.5">
                       <Globe className="w-4 h-4 text-purple-400" />
-                      KEY CONTRIBUTIONS DURING EXPERIENCE:
+                      HIGHLIGHTS:
                     </h4>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                       {exp.keyAchievements.map((ach, i) => (
